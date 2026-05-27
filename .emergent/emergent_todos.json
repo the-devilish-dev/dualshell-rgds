@@ -29,14 +29,14 @@
   },
   {
     "content": "Phase 2B: Build complete Kotlin/Android scaffold source files",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Phase 3: End-to-end testing via testing_agent_v3 (US-S1..US-S11)",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Phase 3: Repo README + GitHub push instructions",
-    "status": "pending"
+    "status": "completed"
   }
 ]

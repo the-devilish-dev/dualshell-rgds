@@ -1,0 +1,42 @@
+[
+  {
+    "content": "Phase 1: Inspect existing FARM template files",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2A: Build FastAPI backend (sessions, apps, games, preferences)",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2A: Build React simulator with Vista Aero design system",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2A: Implement all four modes (Android/Linux/Game/Focus)",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2A: Implement opposite-screen keyboard routing rule",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2A: Implement orientation toggle (vertical/book) with reflow animation",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2A: Implement lid close/open with state persistence",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2B: Build complete Kotlin/Android scaffold source files",
+    "status": "in_progress"
+  },
+  {
+    "content": "Phase 3: End-to-end testing via testing_agent_v3 (US-S1..US-S11)",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 3: Repo README + GitHub push instructions",
+    "status": "pending"
+  }
+]
